@@ -1,0 +1,6 @@
+{
+  "name": "Deadweight",
+  "description": "A 3D active-ragdoll physics sandbox featuring Euphoria-style stumbling, dynamic balance recovery, ballistic weapons, combat knife slashes, dismemberment, and persistent blood splatter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
